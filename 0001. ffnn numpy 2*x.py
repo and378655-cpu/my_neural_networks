@@ -48,7 +48,7 @@ for epoch in range(epochs):
 
 
 #inference
-x=np.random.rand(1,1)/100
+x=np.random.rand(1,1)
 z1=x@w1+b1
 a1=relu(z1)
 z2=a1@w2+b2
